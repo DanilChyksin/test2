@@ -1,5 +1,5 @@
-const pow2 = (base, exponent) => {
+const newPow = (base, exponent) => {
   if (exponent === 0) return 1;
-  if (exponent < 0) return 1 / pow(base, -exponent);
-  return base * pow2(base, exponent - 1);
+  if (exponent < 0) return 1 / newPow(base, -exponent);
+  return base * newPow(base, exponent - 1);
 };
